@@ -78,7 +78,7 @@ Rangers make their way through space thanks to their skill with weapons. You can
 * Key Ability: Might.
 
 ## Scientists
-It encompasses all scholars working in the various fields of science. They have spent their lives in the pursuit of knowledge and can control powerful and dangerous technologies.
+It encompasses all scholars working in the various fields of science. They have dedicated their lives in the pursuit of knowledge to learn how to control powerful and dangerous technologies.
 * Key Ability: Intellect.
 
 # Character Actions
