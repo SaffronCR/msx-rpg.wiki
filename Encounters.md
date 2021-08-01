@@ -28,11 +28,11 @@ If you use an attack that is weak against the enemy, you will get WEAK! and that
 
 # Creature Types
 
-* - No resistance (Target takes regular damage).
-* Wk. Weak (Target takes max damage).
-* St. Strong (Target takes minimum damage, at least 1).
-* Nu. Null (Attack does not affect target).
-* Rf. Reflect (Target reflects the damage to the attacker).
-* Dr. Drain (Target is instead healed by the attack).
+* **-** No resistance (Target takes regular damage).
+* **Wk**. Weak (Target takes max damage).
+* **St.** Strong (Target takes minimum damage, at least 1).
+* **Nu.** Null (Attack does not affect target).
+* **Rf.** Reflect (Target reflects the damage to the attacker).
+* **Dr.** Drain (Target is instead healed by the attack).
 
 
