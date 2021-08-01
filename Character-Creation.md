@@ -70,7 +70,7 @@ Influencers are interplanetary celebrities, paragons of charm, nimble tongues, a
 * Key Ability: Personality.
 
 ## Pirates
-Adventurers of questionable past, Smugglers, looters... You name it. They hate to work and always look for an easy reward. Pirates live as if there was no tomorrow.
+Adventurers of questionable past, smugglers, swashbucklers, raiders... You name it. They hate to work and always look for an easy reward. Pirates live as if there was no tomorrow.
 * Key Ability: Dexterity.
 
 ## Rangers
