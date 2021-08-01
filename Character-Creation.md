@@ -21,7 +21,7 @@ This ability measures the character's physical prowess.
 The ability to perform a difficult action quickly and skillfully.
 
 ## Intellect
-The faculty of reasoning and understanding. Defines the character's mental powers.
+The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
 
 ## Personality
 A combination of charm, appeal, and leadership.
