@@ -1,11 +1,14 @@
 # Character Abilities
 
-Your character’s ability scores determine their capabilities. Each character has three abilities: Might, Dexterity, Intellect and Personality.
+Your character’s ability scores determine their capabilities. Each character has four abilities: Might (MIG), Dexterity (DEX), Intellect (INT), and Personality (PER).
 
 These abilities have a score ranging from 3 to 18, and a modifier between -3 to +3.
 
+Ability scores are determined randomly by rolling three six-sided dice (3d6), the total shown on the dice is your character's Might ability score, repeat the process for Dexterity, Intellect, and Personality.
+
 | Ability Score | Modifier |
 |:-------------:|:--------:|
+| 2             | -4       |
 | 3             | -3       |
 | 4-5           | -2       |
 | 6-8           | -1       |
@@ -13,6 +16,7 @@ These abilities have a score ranging from 3 to 18, and a modifier between -3 to 
 | 13-15         | +1       |
 | 16-17         | +2       |
 | 18            | +3       |
+| 19            | +4       |
 
 ## Might
 This ability measures the character's physical prowess.
@@ -24,41 +28,65 @@ The ability to perform a difficult action quickly and skillfully.
 The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
 
 ## Personality
-A combination of charm, appeal, intuition and empathy.
+A combination of determination, charm, appeal, intuition and empathy.
 
 # Character Races
 
 ## Humans
-Considered a mediocre race at best by the other aliens, their eagerness to explore, adapt and interact with other races has led them to become a significant player in the universe.
-They come in all forms and shapes and are kind of jack of all trades.
+Considered mediocre at best by the other aliens, their eagerness to explore, adapt and interact with other races has led them to become a significant player in the universe.
+They come in all forms and shapes and are a jack of all trades kind of race.
+* Ability Score Modifiers: None.
+* HP Dice: d6.
+* Weak To: None.
+* Strong To: None.
 
 ## Krigons
 Krigons are a race of powerful and proud warriors.
 Their appearance resembles that of a gecko, they are somewhat shorter than an average human, and robust.
 They tend to be sullen and taciturn. They care little for humor, their life is centered on being strong and brave.
 When they are not fighting, they can be found at the bar drinking and celebrating their latest conquest.
+* Ability Score Modifiers: +1 MIG, -1 INT.
+* HP Dice: d10.
+* Weak To: Electric.
+* Strong To: Kinetic.
 
 ## Torems
 These cat-like creatures are lively and have a sly sense of humor.
 Their diminutive stature has made them suspicious of larger races, they tend to be reserved with those they do not know.
 Torems like to enjoy the good life and taking a good nap from time to time, although they are not afraid of adventure.
 They are agile and fast, although less strong than other races.
+* Ability Score Modifiers: +1 DEX, -1 MIG.
+* HP Dice: d4.
+* Weak To: Fire.
+* Strong To: Ice.
 
 ## Vrisks
-Their insect-like appearance usually leads other races to underestimate them.
+Their insect-like appearance and somewhat clumsiness usually lead other races to underestimate them.
 In reality, Vrisks are creatures of great intellect and lovers of all forms of art.
 They tend towards pessimism and cynicism and believe themselves superior to other races.
 Vrisks have four arms, four legs, and a face that resembles that of a wasp.
+* Ability Score Modifiers: +1 INT, -1 DEX.
+* HP Dice: d8.
+* Weak To: Ice.
+* Strong To: Fire.
 
 # Character Jobs
 
-## Influencer
+## Influencers
+Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain some viewers, even if they don't know what they're doing.
+* Key Ability: Personality.
 
-## Pirate
+## Pirates
+Adventurers of questionable past, Smugglers, looters... You name it. They hate to work and always look for an easy reward. Pirates live as if there was no tomorrow.
+* Key Ability: Dexterity.
 
-## Ranger
+## Rangers
+Rangers make their way through space thanks to their skill with weapons. You can find them working as mercenaries, bounty hunters... Anything that pays well enough.
+* Key Ability: Might.
 
-## Scientist
+## Scientists
+It encompasses all scholars working in the various fields of science. They have spent their lives in the pursuit of knowledge and can control powerful and dangerous technologies.
+* Key Ability: Intellect.
 
 # Character Actions
 
