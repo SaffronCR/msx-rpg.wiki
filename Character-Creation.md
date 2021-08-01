@@ -24,7 +24,7 @@ The ability to perform a difficult action quickly and skillfully.
 The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
 
 ## Personality
-A combination of charm, appeal, and leadership.
+A combination of charm, appeal, intuition and empathy.
 
 # Character Races
 
@@ -60,3 +60,19 @@ They are agile and fast, although less strong than other races.
 
 ## Scientist
 
+# Character Actions
+
+Each action is tied to a key ability. You add your modifier for this ability to checks when using that action.
+
+* Athletics (Might).
+* Culture (Intellect).
+* Defense (Might).
+* Interaction (Personality).
+* Medicine (Intellect).
+* Melee Weapons (Might).
+* Perception (Personality).
+* Ranged Weapons (Dexterity).
+* Stealth (Dexterity).
+* Survival (Personality).
+* Technology (Intellect).
+* Thievery (Dexterity).
