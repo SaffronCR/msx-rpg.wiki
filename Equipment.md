@@ -3,7 +3,7 @@
 All armor have a slot in which you can put an elemental crystal.
 
 | Name              | AC |
-|-------------------|----|
+|:------------------|:---|
 | Naked (No Armor)  | 10 |
 | Cloth Armor       | 11 |
 | Padded Armor      | 13 |
@@ -34,7 +34,7 @@ All armor have a slot in which you can put an elemental crystal.
 # Weapons
 
 | Name              | Level | Damage | Type     |
-|-------------------|-------|--------|----------|
+|:------------------|:------|:-------|:---------|
 | Flare Gun         | 1     | 1d3    | Fire     |
 | Cryo Pistol       | 1     | 1d4    | Ice      |
 | Plasma Gun        | 1     | 1d4    | Electric |
