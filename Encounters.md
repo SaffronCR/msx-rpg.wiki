@@ -13,7 +13,7 @@ When you attack you roll a 1d20:
 * If you roll a natural 20 you get a critical hit.
 * All other results is a normal hit.
 
-If you use a crystal of the same type as your weapon/tech, you get COMBO! and the crystal won’t disappear, it will become white (extra turn).
+If you use a weapon/tech of the same type as your armor elemental slot, you get COMBO! and the crystal won’t disappear, it will become white (extra turn).
 
 If you use an attack that is effective against the enemy, you will get MAX DMG! and that attack will deal the max damage.
 
