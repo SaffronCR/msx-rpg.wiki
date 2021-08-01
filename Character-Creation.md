@@ -66,7 +66,7 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 # Character Jobs
 
 ## Influencers
-Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain some viewers, even if they don't know what they're doing.
+Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
 * Key Ability: Personality.
 
 ## Pirates
