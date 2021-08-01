@@ -25,8 +25,6 @@ If you use an attack that is weak against the enemy, you will get WEAK! and that
 * Fire.
 * Ice.
 * Electric.
-* Ground.
-* Water.
 
 # Creature Types
 
