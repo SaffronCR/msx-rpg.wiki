@@ -1,6 +1,6 @@
 # Character Abilities
 
-Your character’s ability scores determine their capabilities. Each character has three abilities: Might, Dexterity and Intellect.
+Your character’s ability scores determine their capabilities. Each character has three abilities: Might, Dexterity, Intellect and Personality.
 
 These abilities have a score ranging from 3 to 18, and a modifier between -3 to +3.
 
@@ -13,6 +13,18 @@ These abilities have a score ranging from 3 to 18, and a modifier between -3 to 
 | 13-15         | +1       |
 | 16-17         | +2       |
 | 18            | +3       |
+
+## Might
+This ability measures the character's physical prowess.
+
+## Dexterity
+The ability to perform a difficult action quickly and skillfully.
+
+## Intellect
+The faculty of reasoning and understanding. Defines the character's mental powers.
+
+## Personality
+A combination of charm, appeal, and leadership.
 
 # Character Races
 
