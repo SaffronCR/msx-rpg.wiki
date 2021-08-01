@@ -1,0 +1,13 @@
+# Star Rangers
+
+Deep in space, far away from the inhabited regions of the galaxy, lies a long-forgotten alien station.
+
+Since its discovery, many expeditions have tried to explore and uncover the secrets of this ancient civilization. Some with noble intentions, others seeking only personal profit.
+
+Neo Midgard, as it’s known nowadays, is home to brave (or perhaps stupid?) settlers, scientists, adventurers, and bandits alike.
+
+Your transport ship has just arrived at Neo-Midgard's docking bay.
+
+You’ve come in hopes to start anew, find some adventures, and who knows, maybe getting rich in the process.
+
+This is your story...
