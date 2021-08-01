@@ -32,12 +32,6 @@ A combination of charm, appeal, intuition and empathy.
 Considered a mediocre race at best by the other aliens, their eagerness to explore, adapt and interact with other races has led them to become a significant player in the universe.
 They come in all forms and shapes and are kind of jack of all trades.
 
-## Vrisks
-Their insect-like appearance usually leads other races to underestimate them.
-In reality, Vrisks are creatures of great intellect and lovers of all forms of art.
-They tend towards pessimism and cynicism and believe themselves superior to other races.
-Vrisks have four arms, four legs, and a face that resembles that of a wasp.
-
 ## Krigons
 Krigons are a race of powerful and proud warriors.
 Their appearance resembles that of a gecko, they are somewhat shorter than an average human, and robust.
@@ -49,6 +43,12 @@ These cat-like creatures are lively and have a sly sense of humor.
 Their diminutive stature has made them suspicious of larger races, they tend to be reserved with those they do not know.
 Torems like to enjoy the good life and taking a good nap from time to time, although they are not afraid of adventure.
 They are agile and fast, although less strong than other races.
+
+## Vrisks
+Their insect-like appearance usually leads other races to underestimate them.
+In reality, Vrisks are creatures of great intellect and lovers of all forms of art.
+They tend towards pessimism and cynicism and believe themselves superior to other races.
+Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 
 # Character Jobs
 
