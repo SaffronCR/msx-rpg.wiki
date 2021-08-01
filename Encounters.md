@@ -19,7 +19,7 @@ If you use an attack that is effective against the enemy, you will get MAX DMG! 
 
 If you use an attack that is weak against the enemy, you will get WEAK! and that attack will deal the minimum damage.
 
-# Weapon/Crystal/Damage Types
+# Elemental Types
 
 * Kinetic.
 * Fire.
