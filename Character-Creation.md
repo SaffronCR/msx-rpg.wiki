@@ -18,6 +18,7 @@ These abilities have a score ranging from 3 to 18, and a modifier between -3 to 
 
 ## Humans
 Considered a mediocre race at best by the other aliens, their eagerness to explore, adapt and interact with other races has led them to become a significant player in the universe.
+They come in all forms and shapes and are kind of jack of all trades.
 
 ## Vrisks
 Their insect-like appearance usually leads other races to underestimate them.
