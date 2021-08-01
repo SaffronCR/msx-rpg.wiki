@@ -1,6 +1,6 @@
 # Character Abilities
 
-Your character’s ability scores determine their capabilities. Each character has four abilities: Might (MIG), Dexterity (DEX), Intellect (INT), and Personality (PER).
+Your character’s ability scores determine their capabilities. Each character has four abilities: Might, Dexterity, Intellect, and Personality.
 
 These abilities have a score ranging from 3 to 18, and a modifier between -3 to +3.
 
@@ -18,17 +18,10 @@ Ability scores are determined randomly by rolling three six-sided dice (3d6), th
 | 18            | +3       |
 | 19            | +4       |
 
-## Might
-This ability measures the character's physical prowess.
-
-## Dexterity
-The ability to perform a difficult action quickly and skillfully.
-
-## Intellect
-The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
-
-## Personality
-A combination of determination, charm, appeal, intuition and empathy.
+* **Might (MIG)**: This ability measures the character's physical prowess.
+* **Dexterity (DEX)**: The ability to perform a difficult action quickly and skillfully.
+* **Intellect (INT)**: The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
+* **Personality (PER)**: A combination of determination, charm, appeal, intuition and empathy.
 
 # Character Races
 
