@@ -1,5 +1,16 @@
 # Armor
 
+All armor have a slot in which you can put an elemental crystal.
+
+| Name              | AC |
+|-------------------|----|
+| Naked (No Armor)  | 10 |
+| Cloth Armor       | 11 |
+| Padded Armor      | 13 |
+| Combat Armor      | 15 |
+| Heavy Armor       | 17 |
+| Ultimate Armor    | 17 |
+
 # Crystals
 
 # Techs
