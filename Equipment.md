@@ -33,9 +33,9 @@ All armor have a slot in which you can put an elemental crystal.
 
 # Weapons
 
-| Name              | Level | Damage | Type     |
-|:------------------|:------|:-------|:---------|
-| Flare Gun         | 1     | 1d3    | Fire     |
-| Cryo Pistol       | 1     | 1d4    | Ice      |
-| Plasma Gun        | 1     | 1d4    | Electric |
-| Tactical Pistol   | 1     | 1d6    | Kinetic  |
+| Name              | Level | Damage | Type     | Profession Proficiency       |
+|:------------------|:------|:-------|:---------|:-----------------------------|
+| Flare Gun         | 1     | 1d3    | Fire     | All                          |
+| Cryo Pistol       | 1     | 1d4    | Ice      | Pirates, Rangers, Scientists |
+| Plasma Gun        | 1     | 1d4    | Electric | Pirates, Rangers             |
+| Tactical Pistol   | 1     | 1d6    | Kinetic  | Rangers                      |
