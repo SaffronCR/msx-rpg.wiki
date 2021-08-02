@@ -97,3 +97,19 @@ Each action is tied to a key ability. You add your modifier for this ability to 
 * Survival (Personality).
 * Technology (Intellect).
 * Thievery (Dexterity).
+
+# Tables
+
+Experience modifier table
+
+| Mult	        | Key Ability Modifier |
+|:-------------:|:--------------------:|
+| 1.2           | -4       |
+| 1.15          | -3       |
+| 1.1           | -2       |
+| 1.05          | -1       |
+| 1             |  0       |
+| 0.95          | +1       |
+| 0.9           | +2       |
+| 0.85          | +3       |
+| 0.8           | +4       |
