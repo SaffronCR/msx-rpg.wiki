@@ -1,3 +1,8 @@
+You must create three characters to have a complete party.
+A good mix of races and professions is essential to complete the adventure.
+
+Rangers are mighty allies in close combat, Scientists support the mission thanks to their high-tech devices, Pirates are dexterous with pistols and locks, and Influencers can charm their way out of any situation.
+
 # Character Abilities
 
 Your character’s ability scores determine their capabilities. Each character has four abilities: Might, Dexterity, Intellect, and Personality.
@@ -86,7 +91,7 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 * Weak To: Ice.
 * Strong To: Fire.
 
-# Character Jobs
+# Character Professions
 
 ## Influencers
 Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
@@ -127,7 +132,7 @@ Each action is tied to a key ability. You add your modifier for this ability to 
 
 # Leveling Up
 
-The Key Ability for each job will determine how much XP the character needs to level up.
+The Key Ability for each profession will determine how much XP the character needs to level up.
 
 The formula is: **Total XP to reach level = [Race Level XP] * [XP Multiplier]**
 
