@@ -29,7 +29,7 @@ Ability scores are determined randomly by rolling three six-sided dice (3d6), th
 Considered mediocre at best by the other aliens, their eagerness to explore, adapt and learn from other races has led them to become a significant player in the universe.
 They come in all forms and shapes and are a jack of all trades kind of race.
 * Ability Score Modifiers: None.
-* HP Dice: d6.
+* HP Die: d6.
 * Weak To: None.
 * Strong To: None.
 
@@ -62,7 +62,7 @@ Their appearance resembles that of a gecko, they are somewhat shorter than an av
 They tend to be sullen and taciturn. They care little for humor, their life is centered on being strong and brave.
 When they are not fighting, they can be found at the bar drinking and celebrating their latest conquest.
 * Ability Score Modifiers: +1 MIG, -1 INT.
-* HP Dice: d10.
+* HP Die: d10.
 * Weak To: Electric.
 * Strong To: Kinetic.
 
@@ -72,7 +72,7 @@ Their diminutive stature has made them suspicious of larger races, they tend to 
 Torems like to enjoy the good life and taking a good nap from time to time, although they are not afraid of adventure.
 They are agile and fast, although less strong than other races.
 * Ability Score Modifiers: +1 DEX, -1 MIG.
-* HP Dice: d4.
+* HP Die: d4.
 * Weak To: Fire.
 * Strong To: Ice.
 
@@ -82,7 +82,7 @@ In reality, Vrisks are creatures of great intellect and lovers of all forms of a
 They tend towards pessimism and cynicism and believe themselves superior to other races.
 Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 * Ability Score Modifiers: +1 INT, -1 DEX.
-* HP Dice: d8.
+* HP Die: d8.
 * Weak To: Ice.
 * Strong To: Fire.
 
