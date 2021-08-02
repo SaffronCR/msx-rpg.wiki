@@ -26,7 +26,7 @@ Ability scores are determined randomly by rolling three six-sided dice (3d6), th
 # Character Races
 
 ## Humans
-Considered mediocre at best by the other aliens, their eagerness to explore, adapt and interact with other races has led them to become a significant player in the universe.
+Considered mediocre at best by the other aliens, their eagerness to explore, adapt and learn from other races has led them to become a significant player in the universe.
 They come in all forms and shapes and are a jack of all trades kind of race.
 * Ability Score Modifiers: None.
 * HP Dice: d6.
