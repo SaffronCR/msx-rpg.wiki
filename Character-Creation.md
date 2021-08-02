@@ -13,15 +13,15 @@ Ability scores are determined randomly by rolling three six-sided dice (3d6), th
 
 | Ability Score | Modifier | XP Multiplier                |
 |:-------------:|:--------:|:----------------------------:|
-| 2             | -4       | 1.2                          |
-| 3             | -3       | 1.15                         |
-| 4-5           | -2       | 1.1                          |
-| 6-8           | -1       | 1.05                         |
-| 9-12          |  0       | 1                            |
-| 13-15         | +1       | 0.95                         |
-| 16-17         | +2       | 0.9                          |
-| 18            | +3       | 0.85                         |
-| 19            | +4       | 0.8                          |
+| 2             | -4       | 1.4                          |
+| 3             | -3       | 1.35                         |
+| 4-5           | -2       | 1.3                          |
+| 6-8           | -1       | 1.25                         |
+| 9-12          |  0       | 1.2                          |
+| 13-15         | +1       | 1.15                         |
+| 16-17         | +2       | 1.1                          |
+| 18            | +3       | 1.05                         |
+| 19            | +4       | 1                            |
 
 # Character Races
 
@@ -94,9 +94,9 @@ The formula is: **Total XP to reach level = [Race Level XP] * [XP Multiplier]**
 
 **Examples:**
 
-A level 1 Human Ranger with a score of 10 in Might will need 1.250 XP to reach level 2.
+A level 1 Human Ranger with a score of 19 in Might will need 1.250 XP to reach level 2.
 
-A level 1 Human Ranger with a score of 19 in Might will need 1.000 XP to reach level 2.
+A level 1 Human Ranger with a score of 10 in Might will need 1.500 XP to reach level 2.
 
 ## Influencers
 Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
