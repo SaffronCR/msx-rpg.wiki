@@ -9,7 +9,7 @@ Neo-Midgard, as it’s known nowadays, is home to brave (or perhaps stupid?) set
 
 Your transport ship has just arrived at Neo-Midgard's docking bay.
 
-You’ve come in hopes to start anew, find some adventures, and who knows, maybe getting rich in the process.
+You’ve come in hopes to start anew, find some adventures, and who knows, maybe get rich in the process.
 
 This is your story...
 
