@@ -88,30 +88,24 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 
 # Character Jobs
 
-The Key Ability for each job will determine how much XP the character needs to level up.
-
-The formula is: **Total XP to reach level = [Race Level XP] * [XP Multiplier]**
-
-**Examples:**
-
-A level 1 Human Ranger with a score of 19 in Might will need 1.250 XP to reach level 2.
-
-A level 1 Human Ranger with a score of 10 in Might will need 1.500 XP to reach level 2.
-
 ## Influencers
 Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
+
 * Key Ability: Personality.
 
 ## Pirates
 Adventurers of questionable past, smugglers, swashbucklers, raiders... You name it. They hate to work and always look for an easy reward. Pirates live as if there was no tomorrow.
+
 * Key Ability: Dexterity.
 
 ## Rangers
 Rangers make their way through space thanks to their skill with weapons. You can find them working as mercenaries, bounty hunters... Anything that pays well enough.
+
 * Key Ability: Might.
 
 ## Scientists
 It encompasses all scholars working in the various fields of science. They have dedicated their lives in the pursuit of knowledge to learn how to control powerful and dangerous technologies.
+
 * Key Ability: Intellect.
 
 # Character Actions
@@ -130,3 +124,15 @@ Each action is tied to a key ability. You add your modifier for this ability to 
 * Survival (Personality).
 * Technology (Intellect).
 * Thievery (Dexterity).
+
+# Leveling Up
+
+The Key Ability for each job will determine how much XP the character needs to level up.
+
+The formula is: **Total XP to reach level = [Race Level XP] * [XP Multiplier]**
+
+**Examples:**
+
+A level 1 Human Ranger with a score of 19 in Might will need 1.250 XP to reach level 2.
+
+A level 1 Human Ranger with a score of 10 in Might will need 1.500 XP to reach level 2.
