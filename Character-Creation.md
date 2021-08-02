@@ -6,22 +6,22 @@ These abilities have a score ranging from 3 to 18, and a modifier between -3 to 
 
 Ability scores are determined randomly by rolling three six-sided dice (3d6), the total shown on the dice is your character's Might ability score, repeat the process for Dexterity, Intellect, and Personality.
 
-| Ability Score | Modifier |
-|:-------------:|:--------:|
-| 2             | -4       |
-| 3             | -3       |
-| 4-5           | -2       |
-| 6-8           | -1       |
-| 9-12          |  0       |
-| 13-15         | +1       |
-| 16-17         | +2       |
-| 18            | +3       |
-| 19            | +4       |
-
 * **Might (MIG)**: This ability measures the character's physical prowess.
 * **Dexterity (DEX)**: The ability to perform a difficult action quickly and skillfully.
 * **Intellect (INT)**: The faculty of logic, reasoning, and understanding. Defines the character's mental powers.
 * **Personality (PER)**: A combination of determination, charm, appeal, intuition and empathy.
+
+| Ability Score | Modifier | XP Multiplier                |
+|:-------------:|:--------:|:----------------------------:|
+| 2             | -4       | 1.2                          |
+| 3             | -3       | 1.15                         |
+| 4-5           | -2       | 1.1                          |
+| 6-8           | -1       | 1.05                         |
+| 9-12          |  0       | 1                            |
+| 13-15         | +1       | 0.95                         |
+| 16-17         | +2       | 0.9                          |
+| 18            | +3       | 0.85                         |
+| 19            | +4       | 0.8                          |
 
 # Character Races
 
@@ -32,6 +32,29 @@ They come in all forms and shapes and are a jack of all trades kind of race.
 * HP Dice: d6.
 * Weak To: None.
 * Strong To: None.
+
+| Level          | XP            | HP             |
+|---------------:|--------------:|---------------:|
+|  1             | 0             |  1d6           |
+|  2             | 1.250         | +1d6           |
+|  3             | 2.500         | +1d6           |
+|  4             | 5.000         | +1d6           |
+|  5             | 10.000        | +1d6           |
+|  6             | 20.000        | +1d6           |
+|  7             | 40.000        | +1d6           |
+|  8             | 75.000        | +1d6           |
+|  9             | 150.000       | +1d6           |
+| 10             | 225.000       | +1d6           |
+| 11             | 300.000       | +2             |
+| 12             | 440.000       | +2             |
+| 13             | 660.000       | +2             |
+| 14             | 880.000       | +2             |
+| 15             | 1.100.000     | +2             |
+| 16             | 1.320.000     | +2             |
+| 17             | 1.540.000     | +2             |
+| 18             | 1.760.000     | +2             |
+| 19             | 1.980.000     | +2             |
+| 20             | 2.200.000     | +2             |
 
 ## Krigons
 Krigons are a race of powerful and proud warriors.
@@ -65,6 +88,16 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 
 # Character Jobs
 
+The Key Ability for each job will determine how much XP the character needs to level up.
+
+The formula is: **Total XP to reach level = [Race Level XP] * [XP Multiplier]**
+
+**Examples:**
+
+A level 1 Human Ranger with a score of 10 in Might will need 1.250 XP to reach level 2.
+
+A level 1 Human Ranger with a score of 19 in Might will need 1.000 XP to reach level 2.
+
 ## Influencers
 Influencers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
 * Key Ability: Personality.
@@ -97,19 +130,3 @@ Each action is tied to a key ability. You add your modifier for this ability to 
 * Survival (Personality).
 * Technology (Intellect).
 * Thievery (Dexterity).
-
-# Tables
-
-Experience modifier table
-
-| Mult	        | Key Ability Modifier |
-|:-------------:|:--------------------:|
-| 1.2           | -4       |
-| 1.15          | -3       |
-| 1.1           | -2       |
-| 1.05          | -1       |
-| 1             |  0       |
-| 0.95          | +1       |
-| 0.9           | +2       |
-| 0.85          | +3       |
-| 0.8           | +4       |
