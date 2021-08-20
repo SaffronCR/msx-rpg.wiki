@@ -35,8 +35,6 @@ Considered mediocre at best by the other aliens, their eagerness to explore, ada
 They come in all forms and shapes and are a jack of all trades kind of race.
 * Ability Score Modifiers: None.
 * HP Die: d6.
-* Weak To: None.
-* Strong To: None.
 
 | Level          | XP            | HP             | | Level          | XP            | HP             |
 |---------------:|--------------:|---------------:|-|---------------:|--------------:|---------------:|
@@ -58,8 +56,6 @@ They tend to be sullen and taciturn. They care little for humor, their life is c
 When they are not fighting, they can be found at the bar drinking and celebrating their latest conquest.
 * Ability Score Modifiers: +1 MIG, -1 INT.
 * HP Die: d10.
-* Weak To: Electric.
-* Strong To: Kinetic.
 
 | Level          | XP            | HP             || Level          | XP            | HP             |
 |---------------:|--------------:|---------------:|-|---------------:|--------------:|---------------:|
@@ -81,8 +77,6 @@ Torems like to enjoy the good life and taking a good nap from time to time, alth
 They are agile and fast, although less strong than other races.
 * Ability Score Modifiers: +1 DEX, -1 MIG.
 * HP Die: d4.
-* Weak To: Fire.
-* Strong To: Ice.
 
 | Level          | XP            | HP             || Level          | XP            | HP             |
 |---------------:|--------------:|---------------:|-|---------------:|--------------:|---------------:|
@@ -104,8 +98,6 @@ They tend towards pessimism and cynicism and believe themselves superior to othe
 Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 * Ability Score Modifiers: +1 INT, -1 DEX.
 * HP Die: d8.
-* Weak To: Ice.
-* Strong To: Fire.
 
 | Level          | XP            | HP             || Level          | XP            | HP             |
 |---------------:|--------------:|---------------:|-|---------------:|--------------:|---------------:|
