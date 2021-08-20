@@ -122,25 +122,25 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 
 # Character Professions
 
-## Streamers
-Streamers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
+## Hunters
+Hunters make their way through space thanks to their skill with weapons. You can find them working as rangers, mercenaries, smugglers... Anything that pays well enough.
 
-* Key Ability: Personality.
+* Key Ability: Might.
 
 ## Pirates
 Adventurers of questionable past, smugglers, swashbucklers, raiders... You name it. They hate to work and always look for an easy reward. Pirates live as if there was no tomorrow.
 
 * Key Ability: Dexterity.
 
-## Hunters
-Hunters make their way through space thanks to their skill with weapons. You can find them working as rangers, mercenaries, smugglers... Anything that pays well enough.
-
-* Key Ability: Might.
-
 ## Scientists
 It encompasses all scholars working in the various fields of science. They have dedicated their lives in the pursuit of knowledge to learn how to control powerful and dangerous technologies.
 
 * Key Ability: Intellect.
+
+## Streamers
+Streamers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
+
+* Key Ability: Personality.
 
 # Character Actions
 
