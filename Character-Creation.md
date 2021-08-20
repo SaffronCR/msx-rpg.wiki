@@ -125,12 +125,12 @@ Adventurers of questionable past, smugglers, swashbucklers, raiders... You name 
 * Key Ability: Dexterity.
 
 ## Scientists
-It encompasses all scholars working in the various fields of science. They have dedicated their lives in the pursuit of knowledge to learn how to control powerful and dangerous technologies.
+It encompasses all scholars working in the various fields of science. They have dedicated their lives in the pursuit of knowledge to learn how to control powerful and dangerous gadgets.
 
 * Key Ability: Intellect.
 
 ## Streamers
-Streamers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing.
+Streamers are interplanetary celebrities, paragons of charm, nimble tongues, and light feet. They will try anything to gain more followers, even if they don't know what they're doing. They create streams and narrate their adventures in real-time for all the galaxy to see.
 
 * Key Ability: Personality.
 
