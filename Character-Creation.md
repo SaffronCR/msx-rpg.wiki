@@ -123,7 +123,7 @@ Vrisks have four arms, four legs, and a face that resembles that of a wasp.
 # Character Professions
 
 ## Hunters
-Hunters make their way through space thanks to their skill with weapons. You can find them working as rangers, mercenaries, smugglers... Anything that pays well enough.
+Hunters make their way through space thanks to their skill with weapons. You can find them working as mercenaries, bodyguards, bounty hunters... Anything that pays well enough.
 
 * Key Ability: Might.
 
