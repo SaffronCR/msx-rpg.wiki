@@ -151,6 +151,10 @@ Each action is tied to a key ability. You add your modifier for this ability to 
 * Technology (Intellect).
 * Thievery (Dexterity).
 
+# Money
+
+You start with 3d6 * 10 Credits
+
 # Leveling Up
 
 The Key Ability for each profession will determine how much XP the character needs to level up.
