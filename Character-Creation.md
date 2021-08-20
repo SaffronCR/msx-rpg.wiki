@@ -133,7 +133,7 @@ Adventurers of questionable past, smugglers, swashbucklers, raiders... You name 
 * Key Ability: Dexterity.
 
 ## Hunters
-Hunters make their way through space thanks to their skill with weapons. You can find them working as rangers, mercenaries, bounty hunters... Anything that pays well enough.
+Hunters make their way through space thanks to their skill with weapons. You can find them working as rangers, mercenaries, smugglers... Anything that pays well enough.
 
 * Key Ability: Might.
 
