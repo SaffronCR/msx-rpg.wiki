@@ -4,7 +4,7 @@ Characters and enemies roll 1d20 and add DEX. The turns are ordered from highest
 
 # Combat
 
-When you attack you roll a 1d20:
+When you attack you roll a 1d20 and add your MIG for melee weapons and DEX for ranged weapons, then:
 * If you roll a natural 1 (the d20 comes up 1) you automatically miss.
 * If you roll a natural 20 (the d20 comes up 20) you automatically get a hit.
 * Otherwise your roll must be equal or bigger than the enemy's Armor Class in order to hit and deal damage.
