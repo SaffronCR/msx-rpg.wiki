@@ -1,17 +1,17 @@
 # Spriggan
 
-| Kine | Fire | Ice | Elec |
-|:----:|:----:|:---:|:----:|
-| Null | -    | -   | Weak |
+| Kinetic | Energy |
+|:-------:|:------:|
+| Null    | Weak   |
 
 # Goblin
 
-| Kine | Fire | Ice | Elec |
-|:----:|:----:|:---:|:----:|
-| -    | -    | -   | Weak |
+| Kinetic | Energy |
+|:-------:|:------:|
+| -       | Weak   |
 
 # Pyro
 
-| Kine | Fire    | Ice  | Elec |
-|:----:|:-------:|:----:|:----:|
-| -    | Reflect | Weak | -    |
+| Kinetic | Energy |
+|:-------:|:------:|
+| Strong  | Reflect|
