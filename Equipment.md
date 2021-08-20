@@ -1,3 +1,7 @@
+# Money
+
+You start with 3d6 * 10 Credits
+
 # Weapons
 
 | Weapon             | Price | Dmg  | Type    | Proficiency | Range |
